@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2eb">
+<title>FORMA — студия архитектуры и дизайна интерьера</title>
+<meta name="description" content="Демонстрационная студия FORMA. Исследуйте интерьерные концепции, сочетания материалов и рассчитайте ориентир стоимости своего дизайн-проекта.">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:title" content="FORMA — архитектура и интерьеры">
+<meta property="og:description" content="Пространство, в котором вы — собой. Интерьерные концепции и палитра натуральных материалов.">
+<meta property="og:image" content="./media/hero-1.webp">
+<link rel="icon" href="./forma.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./middle.css"><link rel="stylesheet" href="./end.css">
+<script defer src="./vendor/gsap/gsap.min.js"></script><script defer src="./vendor/gsap/ScrollTrigger.min.js"></script><script defer src="./vendor/gsap/SplitText.min.js"></script>
+<script defer src="./main.js"></script><script defer src="./middle.js"></script><script defer src="./end.js"></script><script defer src="./motion-gsap.js"></script>
+</head>
+<body id="top">
+<a class="jump-content" href="#main">К содержанию</a>
+<header class="mast">
+<div class="mast-inner">
+<a class="brand" href="#top" aria-label="FORMA, на главную"><span class="brand-symbol" aria-hidden="true"></span>FORMA</a>
+<nav class="mast-nav" aria-label="Основная навигация"><a href="#projects">Проекты</a><a href="#services">Услуги</a><a href="#approach">Подход</a><a href="#cost">Стоимость</a><a href="#contact">Контакты</a></nav>
+<a href="#contact" class="head-action">Обсудить проект <span aria-hidden="true">↗</span></a>
+<button type="button" class="menu-key" aria-label="Открыть меню" aria-controls="mobile-nav" aria-expanded="false"><i></i><i></i></button>
+</div>
+<nav id="mobile-nav" class="mobile-nav" aria-label="Мобильная навигация" inert><div><a href="#projects">Проекты</a><a href="#services">Услуги</a><a href="#approach">Подход</a><a href="#cost">Стоимость</a><a href="#contact">Контакты</a></div></nav>
+<div class="read-progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="opening" aria-labelledby="hero-title">
+<div class="opening-copy">
+<p class="studio-label"><span></span> Студия архитектуры и интерьера</p>
+<h1 id="hero-title">Пространство,<br>в котором вы —<br><em>собой.</em></h1>
+<p class="hero-sub">Проектируем дома и интерьеры вокруг ваших привычек. Начинаем с естественного света, пропорций и фактуры материалов.</p>
+<div class="hero-actions"><a href="#projects" class="ink-action">Смотреть проекты <span aria-hidden="true">↗</span></a><a href="#contact" class="line-action">Обсудить интерьер <span aria-hidden="true">↗</span></a></div>
+<a class="down-link" href="#approach"><span aria-hidden="true">↓</span> О философии студии</a>
+</div>
+<figure class="hero-plate" aria-label="Избранные интерьерные этюды">
+<picture class="plate-slide selected"><source media="(max-width: 700px)" srcset="./media/hero-1-small.webp"><img src="./media/hero-1.webp" fetchpriority="high" alt="Интерьер гостиной в естественном свете"></picture>
+<span class="corner-mark" aria-hidden="true"></span>
+<figcaption class="plate-caption"><div class="plate-title"><span class="plate-kicker">Интерьерный этюд <b>01 / 03</b></span><span class="plate-name" aria-live="polite">Тихая гостиная</span></div>
+<div class="plate-controls"><button type="button" data-slide="-1" aria-label="Предыдущий интерьер">←</button><button type="button" data-slide="1" aria-label="Следующий интерьер">→</button></div></figcaption>
+</figure></section>
+<section class="fm fm-about" id="approach" aria-labelledby="fm-about-title">
+  <div class="fm-inner fm-about-grid">
+    <div class="fm-about-image fm-reveal"><img src="./media/philosophy.webp" alt="Интерьер в естественном свете" loading="lazy" decoding="async"></div>
+    <div class="fm-about-copy"><p class="fm-label">Философия студии</p><h2 id="fm-about-title">В основе —<br><i>человек</i></h2>
+    <p class="fm-lead">У каждого дома есть свой ритм. Мы начинаем с того, как проходит ваш день.</p>
+    <p>Где хочется завтракать, что держать под рукой, куда падает вечерний свет. Из этих наблюдений складывается планировка. Дальше выбираем фактуры и проверяем, как они будут стареть, звучать и ощущаться в повседневной жизни.</p></div>
+  </div>
+</section>
+<section class="fm fm-projects" id="projects" aria-labelledby="fm-projects-title">
+  <div class="fm-inner"><div class="fm-head"><div><p class="fm-label">Портфолио</p><h2 id="fm-projects-title">Избранные <i>проекты</i></h2></div><p class="fm-note">Демонстрационные концепции</p></div>
+  <div class="fm-filters" role="group" aria-label="Категории проектов"><button type="button" data-fm-filter="all" aria-pressed="true">Все</button><button type="button" data-fm-filter="flat" aria-pressed="false">Квартиры</button><button type="button" data-fm-filter="house" aria-pressed="false">Загородные дома</button><button type="button" data-fm-filter="public" aria-pressed="false">Коммерческие пространства</button></div>
+  <div class="fm-works">
+    <article class="fm-work" data-category="flat" data-fm-id="1" data-description="Пластика стен объединяет гостиную и столовую. Встроенное хранение оставляет свободными проходы, а текстиль смягчает звук в открытой части квартиры."><a href="./media/project-1-1.webp" aria-label="Открыть проект «Тихий контур»"><div class="fm-work-image"><img src="./media/project-1-1.webp" loading="lazy" decoding="async" alt="Интерьер для концепции «Тихий контур»"></div><div class="fm-work-info"><div><small>Квартира</small><h3>Тихий контур</h3></div><span class="fm-arrow" aria-hidden="true">↗</span></div></a></article>
+    <article class="fm-work" data-category="house" data-fm-id="2" data-description="В этой концепции общие комнаты следуют за движением дневного света. Природная палитра связывает внутренние помещения с видом за окном."><a href="./media/project-2-1.webp" aria-label="Открыть проект «Дом у кромки»"><div class="fm-work-image"><img src="./media/project-2-1.webp" loading="lazy" decoding="async" alt="Интерьер для концепции «Дом у кромки»"></div><div class="fm-work-info"><div><small>Загородный дом</small><h3>Дом у кромки</h3></div><span class="fm-arrow" aria-hidden="true">↗</span></div></a></article>
+    <article class="fm-work" data-category="public" data-fm-id="3" data-description="Планировка строится вокруг встреч разной продолжительности. Открытые места соседствуют с камерными зонами, а свет помогает выбрать подходящий ритм."><a href="./media/project-3-1.webp" aria-label="Открыть проект «Место встречи»"><div class="fm-work-image"><img src="./media/project-3-1.webp" loading="lazy" decoding="async" alt="Интерьер для концепции «Место встречи»"></div><div class="fm-work-info"><div><small>Коммерческое пространство</small><h3>Место встречи</h3></div><span class="fm-arrow" aria-hidden="true">↗</span></div></a></article>
+    <article class="fm-work" data-category="flat" data-fm-id="4" data-description="Спокойный фон подчёркивает предметы округлых форм. Мы продумываем короткие бытовые маршруты и оставляем место для отдыха вдвоём."><a href="./media/project-4-1.webp" aria-label="Открыть проект «Мягкая геометрия»"><div class="fm-work-image"><img src="./media/project-4-1.webp" loading="lazy" decoding="async" alt="Интерьер для концепции «Мягкая геометрия»"></div><div class="fm-work-info"><div><small>Квартира</small><h3>Мягкая геометрия</h3></div><span class="fm-arrow" aria-hidden="true">↗</span></div></a></article>
+  </div></div>
+  <dialog class="fm-dialog" aria-labelledby="fm-gallery-title"><div class="fm-dialog-top"><span>Демонстрационная концепция</span><button class="fm-close" type="button" aria-label="Закрыть проект">×</button></div>
+    <div class="fm-stage"></div><div class="fm-dialog-info"><div><p class="fm-label" id="fm-gallery-type"></p><h3 id="fm-gallery-title"></h3></div>
+    <div class="fm-gallery-nav"><button type="button" data-fm-dir="-1" aria-label="Предыдущее фото">←</button><output aria-live="polite">01 / 03</output><button type="button" data-fm-dir="1" aria-label="Следующее фото">→</button></div></div><p class="fm-dialog-desc"></p></dialog>
+</section>
+<section class="fm fm-services" id="services" aria-labelledby="fm-services-title"><div class="fm-inner fm-services-grid"><div><p class="fm-label">Услуги</p><h2 id="fm-services-title">Что мы<br><i>делаем</i></h2></div><div class="fm-services-list">
+    <details class="fm-service"><summary><span class="fm-num">01</span><h3>Дизайн интерьера</h3><span class="fm-plus" aria-hidden="true"></span></summary><div class="fm-service-body"><div><p>От расстановки мебели до чертежей отдельных узлов. Состав проекта зависит от выбранного пакета.</p><p>Обмерный план, варианты зонирования, палитра материалов, визуализации и рабочие чертежи.</p><p class="fm-price-note">Демонстрационный ориентир — от 1 500 ₽/м² за планировку.</p></div></div></details>
+    <details class="fm-service"><summary><span class="fm-num">02</span><h3>Архитектурное проектирование</h3><span class="fm-plus" aria-hidden="true"></span></summary><div class="fm-service-body"><div><p>Связываем внешний облик дома, участок и сценарии жизни внутри.</p><p>Посадка дома на участке, планы этажей, фасады, разрезы и принципы выбора конструкций.</p><p class="fm-price-note">Расчёт зависит от площади дома, рельефа участка и объёма документации.</p></div></div></details>
+    <details class="fm-service"><summary><span class="fm-num">03</span><h3>Комплектация и сопровождение</h3><span class="fm-plus" aria-hidden="true"></span></summary><div class="fm-service-body"><div><p>Помогаем сохранить замысел на этапе закупок и строительных работ.</p><p>Ведомости отделки и мебели, подбор аналогов, ответы на вопросы по чертежам и сверка решений.</p><p class="fm-price-note">Демонстрационная надбавка за сопровождение — 800 ₽/м².</p></div></div></details>
+</div></div></section>
+<section class="fm fm-materials" id="materials" aria-labelledby="fm-materials-title"><div class="fm-inner fm-materials-grid"><div class="fm-material-copy"><p class="fm-label">Коллекция материалов</p><h2 id="fm-materials-title">На <i>ощупь</i></h2><div class="fm-samples" role="group" aria-label="Выберите материал"><button type="button" aria-label="Дерево" aria-pressed="true" title="Дерево" data-fm-sample="wood"><span></span></button><button type="button" aria-label="Натуральный камень" aria-pressed="false" title="Натуральный камень" data-fm-sample="stone"><span></span></button><button type="button" aria-label="Текстиль" aria-pressed="false" title="Текстиль" data-fm-sample="textile"><span></span></button><button type="button" aria-label="Декоративные поверхности" aria-pressed="false" title="Декоративные поверхности" data-fm-sample="surface"><span></span></button></div><div class="fm-mat-descriptions"><div data-fm-mat="wood"><h3>Дерево</h3><p>Древесный рисунок задаёт масштаб плоскости. Направление волокон помогает связать пол, мебель и стеновые панели.</p></div><div data-fm-mat="stone" hidden><h3>Натуральный камень</h3><p>Камень выбираем крупными фрагментами, чтобы увидеть рисунок прожилок. Матовая обработка приглушает блики и сохраняет глубину поверхности.</p></div><div data-fm-mat="textile" hidden><h3>Текстиль</h3><p>Переплетение нитей влияет на то, как ткань пропускает свет и смягчает звук. Для штор и обивки подбираем разную плотность.</p></div><div data-fm-mat="surface" hidden><h3>Декоративные поверхности</h3><p>Тон отделки меняется от окна к глубине комнаты. Выкрасы рассматриваем на вертикальной плоскости утром и вечером.</p></div></div></div><div class="fm-material-images"><img class="fm-chosen" src="./media/material-wood.webp" alt="Дерево, образец фактуры" aria-hidden="false" loading="lazy" decoding="async"><img class="" src="./media/material-stone.webp" alt="Натуральный камень, образец фактуры" aria-hidden="true" loading="lazy" decoding="async"><img class="" src="./media/material-textile.webp" alt="Текстиль, образец фактуры" aria-hidden="true" loading="lazy" decoding="async"><img class="" src="./media/material-surface.webp" alt="Декоративные поверхности, образец фактуры" aria-hidden="true" loading="lazy" decoding="async"></div></div></section>
+<section class="fm fm-process" id="process" aria-labelledby="fm-process-title"><div class="fm-inner"><p class="fm-label">Этапы работы</p><h2 id="fm-process-title">От замысла<br><i>до реализации</i></h2><ol class="fm-steps"><li><span aria-hidden="true">01</span><h3>Знакомство и обсуждение</h3><p>Собираем привычки, пожелания и ограничения.</p></li><li><span aria-hidden="true">02</span><h3>Концепция</h3><p>Определяем атмосферу и сочетания материалов.</p></li><li><span aria-hidden="true">03</span><h3>Планировочные решения</h3><p>Примеряем сценарии жизни к плану пространства.</p></li><li><span aria-hidden="true">04</span><h3>Визуализация</h3><p>Рассматриваем объёмы, освещение и цвет.</p></li><li><span aria-hidden="true">05</span><h3>Рабочая документация</h3><p>Переводим решения в чертежи для реализации.</p></li><li><span aria-hidden="true">06</span><h3>Сопровождение реализации</h3><p>Сверяем детали на площадке с замыслом.</p></li></ol></div></section>
+
+<section id="cost" class="fe-section fe-cost" aria-labelledby="fe-cost-title">
+  <div class="fe-wrap">
+    <div class="fe-heading"><p class="fe-kicker">Стоимость</p><h2 id="fe-cost-title">Рассчитать проект</h2><p>Выберите состав работ для вашего пространства.</p></div>
+    <div class="fe-calc">
+      <div class="fe-controls">
+        <label class="fe-label" for="fe-object">Тип объекта</label>
+        <select id="fe-object" class="fe-input"><option value="1">Квартира</option><option value="1.15">Загородный дом</option><option value="1.25">Коммерческое пространство</option></select>
+        <div class="fe-area"><label class="fe-label" for="fe-area">Площадь</label><div><input id="fe-area" type="number" min="20" max="500" step="1" value="80" inputmode="numeric" aria-describedby="fe-area-error"><span>м²</span></div></div>
+        <input type="range" id="fe-slider" min="20" max="500" value="80" aria-label="Площадь помещения, квадратные метры">
+        <div class="fe-range-ends"><span>20 м²</span><span>500 м²</span></div>
+        <p class="fe-error" id="fe-area-error" aria-live="polite"></p>
+        <fieldset class="fe-fieldset"><legend>Пакет услуг</legend><div class="fe-packages">
+          <label><input type="radio" name="fe-package" value="1500"><span>Планировка</span></label>
+          <label><input type="radio" name="fe-package" value="3000" checked><span>Концепция</span></label>
+          <label><input type="radio" name="fe-package" value="5000"><span>Полный проект</span></label>
+        </div></fieldset>
+        <label class="fe-support"><input id="fe-support" type="checkbox"><span>Добавить сопровождение</span><small>+800 ₽/м²</small></label>
+      </div>
+      <div class="fe-estimate">
+        <p class="fe-kicker">Предварительный расчёт</p><output id="fe-total" aria-live="polite">240 000 ₽</output>
+        <p id="fe-package-info">Планировка, концепция материалов и визуальное решение интерьера.</p>
+        <div class="fe-breakdown"><span>Площадь × ставка × коэффициент объекта</span><strong id="fe-formula">80 м² × 3 000 ₽/м² × 1</strong></div>
+        <p class="fe-fine">Демонстрационные расценки. Расчёт не является коммерческой офертой.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="faq" class="fe-section fe-faq" aria-labelledby="fe-faq-title">
+  <div class="fe-wrap fe-split">
+    <div class="fe-heading"><p class="fe-kicker">О проекте</p><h2 id="fe-faq-title">Частые вопросы</h2></div>
+    <div class="fe-questions">
+      <details><summary>С чего начинается работа?</summary><div><p>С разговора об образе жизни и задачах пространства. Затем мы сверяем исходный план, фиксируем пожелания и собираем задание на проектирование.</p></div></details>
+      <details><summary>Что входит в дизайн-проект?</summary><div><p>Планировка определяет устройство помещений. В пакете «Концепция» к ней добавляются подбор материалов и визуальное решение. Полный проект включает также рабочие чертежи и спецификации для реализации.</p></div></details>
+      <details><summary>От чего зависят сроки?</summary><div><p>На график влияют площадь, сложность планировки, количество помещений и скорость согласований. Календарь каждого этапа составляют после знакомства с задачей.</p></div></details>
+      <details><summary>Как формируется стоимость?</summary><div><p>В демонстрационной модели площадь умножается на ставку пакета и коэффициент объекта. Сопровождение при выборе прибавляется отдельно, по 800 ₽ за квадратный метр.</p></div></details>
+      <details><summary>Зачем нужно сопровождение?</summary><div><p>Во время реализации возникают вопросы по чертежам, материалам и заменам. Сопровождение помогает согласовать решения на объекте и сохранить исходный замысел.</p></div></details>
+    </div>
+  </div>
+</section>
+<section id="contact" class="fe-section fe-contact" aria-labelledby="fe-contact-title">
+  <div class="fe-wrap fe-split">
+    <div class="fe-heading"><p class="fe-kicker">Обсудить проект</p><h2 id="fe-contact-title">С чего начнётся<br><em>ваш интерьер?</em></h2><p>Соберите короткий бриф о пространстве и своих приоритетах. Для демонстрации достаточно трёх шагов.</p></div>
+    <div class="fe-brief">
+      <div class="fe-progress"><span id="fe-step-caption">Шаг 1 из 3</span><span id="fe-step-name">Объект</span></div><div class="fe-meter" aria-hidden="true"><i></i></div>
+      <form id="fe-wizard" novalidate>
+        <div class="fe-pages">
+          <fieldset data-page="0" class="fe-page"><legend>Какое у вас пространство?</legend><div class="fe-choices">
+            <label><input type="radio" name="fe-kind" value="Квартира" required><span>Квартира</span></label>
+            <label><input type="radio" name="fe-kind" value="Загородный дом"><span>Загородный дом</span></label>
+            <label><input type="radio" name="fe-kind" value="Коммерческое пространство"><span>Коммерческое пространство</span></label>
+          </div></fieldset>
+          <fieldset data-page="1" class="fe-page" hidden disabled><legend>Площадь и состав работ</legend>
+            <label for="fe-brief-area" class="fe-label">Площадь, м²</label><input class="fe-input" type="number" id="fe-brief-area" min="1" max="100000" step="1" placeholder="Например, 80" inputmode="numeric" required>
+            <fieldset class="fe-fieldset"><legend>Какие услуги вам нужны?</legend><div class="fe-checks">
+              <label><input type="checkbox" name="fe-service" value="Дизайн интерьера">Дизайн интерьера</label><label><input type="checkbox" name="fe-service" value="Архитектурное проектирование">Архитектурное проектирование</label><label><input type="checkbox" name="fe-service" value="Комплектация и сопровождение">Комплектация и сопровождение</label>
+            </div></fieldset>
+          </fieldset>
+          <fieldset data-page="2" class="fe-page" hidden disabled><legend>Что для вас важно?</legend>
+            <label for="fe-priority" class="fe-label">Главный приоритет</label><select class="fe-input" id="fe-priority" required><option value="">Выберите приоритет</option><option>Удобная планировка</option><option>Натуральные материалы</option><option>Цельный визуальный образ</option><option>Помощь на этапе реализации</option></select>
+            <label for="fe-budget" class="fe-label">Бюджет на проектирование</label><select class="fe-input" id="fe-budget" required><option value="">Выберите диапазон</option><option>До 300 000 ₽</option><option>300 000–700 000 ₽</option><option>Более 700 000 ₽</option><option>Пока не определён</option></select>
+          </fieldset>
+          <div data-page="3" class="fe-page fe-done" hidden tabindex="-1"><h3>Ваш бриф готов</h3><p id="fe-recap"></p><p>Это демонстрация. Заявка не отправлена, контактные данные не собирались.</p></div>
+        </div>
+        <p class="fe-error" id="fe-form-error" role="alert"></p>
+        <div class="fe-actions"><button id="fe-back" type="button" hidden>← Назад</button><button id="fe-next" type="submit">Далее <span aria-hidden="true">→</span></button></div>
+      </form>
+      <noscript>Для пошагового брифа и пересчёта стоимости включите JavaScript.</noscript>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="fe-footer">
+  <div class="fe-wrap"><div class="fe-footer-top"><a class="fe-wordmark" href="#top" aria-label="FORMA, в начало страницы">FORMA</a><a class="fe-up" href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
+    <nav aria-label="Разделы в подвале"><a href="#projects">Проекты</a><a href="#services">Услуги</a><a href="#approach">Подход</a><a href="#cost">Стоимость</a><a href="#contact">Контакты</a></nav>
+    <p class="fe-demo">Демонстрационный сайт вымышленной студии. Концепции, услуги и расчёты созданы для портфолио.</p>
+  </div>
+</footer>
+
+</body></html>
+

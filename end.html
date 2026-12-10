@@ -1,0 +1,76 @@
+<section id="cost" class="fe-section fe-cost" aria-labelledby="fe-cost-title">
+  <div class="fe-wrap">
+    <div class="fe-heading"><p class="fe-kicker">Стоимость</p><h2 id="fe-cost-title">Рассчитать проект</h2><p>Выберите состав работ для вашего пространства.</p></div>
+    <div class="fe-calc">
+      <div class="fe-controls">
+        <label class="fe-label" for="fe-object">Тип объекта</label>
+        <select id="fe-object" class="fe-input"><option value="1">Квартира</option><option value="1.15">Загородный дом</option><option value="1.25">Коммерческое пространство</option></select>
+        <div class="fe-area"><label class="fe-label" for="fe-area">Площадь</label><div><input id="fe-area" type="number" min="20" max="500" step="1" value="80" inputmode="numeric" aria-describedby="fe-area-error"><span>м²</span></div></div>
+        <input type="range" id="fe-slider" min="20" max="500" value="80" aria-label="Площадь помещения, квадратные метры">
+        <div class="fe-range-ends"><span>20 м²</span><span>500 м²</span></div>
+        <p class="fe-error" id="fe-area-error" aria-live="polite"></p>
+        <fieldset class="fe-fieldset"><legend>Пакет услуг</legend><div class="fe-packages">
+          <label><input type="radio" name="fe-package" value="1500"><span>Планировка</span></label>
+          <label><input type="radio" name="fe-package" value="3000" checked><span>Концепция</span></label>
+          <label><input type="radio" name="fe-package" value="5000"><span>Полный проект</span></label>
+        </div></fieldset>
+        <label class="fe-support"><input id="fe-support" type="checkbox"><span>Добавить сопровождение</span><small>+800 ₽/м²</small></label>
+      </div>
+      <div class="fe-estimate">
+        <p class="fe-kicker">Предварительный расчёт</p><output id="fe-total" aria-live="polite">240 000 ₽</output>
+        <p id="fe-package-info">Планировка, концепция материалов и визуальное решение интерьера.</p>
+        <div class="fe-breakdown"><span>Площадь × ставка × коэффициент объекта</span><strong id="fe-formula">80 м² × 3 000 ₽/м² × 1</strong></div>
+        <p class="fe-fine">Демонстрационные расценки. Расчёт не является коммерческой офертой.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="faq" class="fe-section fe-faq" aria-labelledby="fe-faq-title">
+  <div class="fe-wrap fe-split">
+    <div class="fe-heading"><p class="fe-kicker">О проекте</p><h2 id="fe-faq-title">Частые вопросы</h2></div>
+    <div class="fe-questions">
+      <details><summary>С чего начинается работа?</summary><div><p>С разговора об образе жизни и задачах пространства. Затем мы сверяем исходный план, фиксируем пожелания и собираем задание на проектирование.</p></div></details>
+      <details><summary>Что входит в дизайн-проект?</summary><div><p>Планировка определяет устройство помещений. В пакете «Концепция» к ней добавляются подбор материалов и визуальное решение. Полный проект включает также рабочие чертежи и спецификации для реализации.</p></div></details>
+      <details><summary>От чего зависят сроки?</summary><div><p>На график влияют площадь, сложность планировки, количество помещений и скорость согласований. Календарь каждого этапа составляют после знакомства с задачей.</p></div></details>
+      <details><summary>Как формируется стоимость?</summary><div><p>В демонстрационной модели площадь умножается на ставку пакета и коэффициент объекта. Сопровождение при выборе прибавляется отдельно, по 800 ₽ за квадратный метр.</p></div></details>
+      <details><summary>Зачем нужно сопровождение?</summary><div><p>Во время реализации возникают вопросы по чертежам, материалам и заменам. Сопровождение помогает согласовать решения на объекте и сохранить исходный замысел.</p></div></details>
+    </div>
+  </div>
+</section>
+<section id="contact" class="fe-section fe-contact" aria-labelledby="fe-contact-title">
+  <div class="fe-wrap fe-split">
+    <div class="fe-heading"><p class="fe-kicker">Обсудить проект</p><h2 id="fe-contact-title">С чего начнётся<br><em>ваш интерьер?</em></h2><p>Соберите короткий бриф о пространстве и своих приоритетах. Для демонстрации достаточно трёх шагов.</p></div>
+    <div class="fe-brief">
+      <div class="fe-progress"><span id="fe-step-caption">Шаг 1 из 3</span><span id="fe-step-name">Объект</span></div><div class="fe-meter" aria-hidden="true"><i></i></div>
+      <form id="fe-wizard" novalidate>
+        <div class="fe-pages">
+          <fieldset data-page="0" class="fe-page"><legend>Какое у вас пространство?</legend><div class="fe-choices">
+            <label><input type="radio" name="fe-kind" value="Квартира" required><span>Квартира</span></label>
+            <label><input type="radio" name="fe-kind" value="Загородный дом"><span>Загородный дом</span></label>
+            <label><input type="radio" name="fe-kind" value="Коммерческое пространство"><span>Коммерческое пространство</span></label>
+          </div></fieldset>
+          <fieldset data-page="1" class="fe-page" hidden disabled><legend>Площадь и состав работ</legend>
+            <label for="fe-brief-area" class="fe-label">Площадь, м²</label><input class="fe-input" type="number" id="fe-brief-area" min="1" max="100000" step="1" placeholder="Например, 80" inputmode="numeric" required>
+            <fieldset class="fe-fieldset"><legend>Какие услуги вам нужны?</legend><div class="fe-checks">
+              <label><input type="checkbox" name="fe-service" value="Дизайн интерьера">Дизайн интерьера</label><label><input type="checkbox" name="fe-service" value="Архитектурное проектирование">Архитектурное проектирование</label><label><input type="checkbox" name="fe-service" value="Комплектация и сопровождение">Комплектация и сопровождение</label>
+            </div></fieldset>
+          </fieldset>
+          <fieldset data-page="2" class="fe-page" hidden disabled><legend>Что для вас важно?</legend>
+            <label for="fe-priority" class="fe-label">Главный приоритет</label><select class="fe-input" id="fe-priority" required><option value="">Выберите приоритет</option><option>Удобная планировка</option><option>Натуральные материалы</option><option>Цельный визуальный образ</option><option>Помощь на этапе реализации</option></select>
+            <label for="fe-budget" class="fe-label">Бюджет на проектирование</label><select class="fe-input" id="fe-budget" required><option value="">Выберите диапазон</option><option>До 300 000 ₽</option><option>300 000–700 000 ₽</option><option>Более 700 000 ₽</option><option>Пока не определён</option></select>
+          </fieldset>
+          <div data-page="3" class="fe-page fe-done" hidden tabindex="-1"><h3>Ваш бриф готов</h3><p id="fe-recap"></p><p>Это демонстрация. Заявка не отправлена, контактные данные не собирались.</p></div>
+        </div>
+        <p class="fe-error" id="fe-form-error" role="alert"></p>
+        <div class="fe-actions"><button id="fe-back" type="button" hidden>← Назад</button><button id="fe-next" type="submit">Далее <span aria-hidden="true">→</span></button></div>
+      </form>
+      <noscript>Для пошагового брифа и пересчёта стоимости включите JavaScript.</noscript>
+    </div>
+  </div>
+</section>
+<footer class="fe-footer">
+  <div class="fe-wrap"><div class="fe-footer-top"><a class="fe-wordmark" href="#top" aria-label="FORMA, в начало страницы">FORMA</a><a class="fe-up" href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
+    <nav aria-label="Разделы в подвале"><a href="#projects">Проекты</a><a href="#services">Услуги</a><a href="#approach">Подход</a><a href="#cost">Стоимость</a><a href="#contact">Контакты</a></nav>
+    <p class="fe-demo">Демонстрационный сайт вымышленной студии. Концепции, услуги и расчёты созданы для портфолио.</p>
+  </div>
+</footer>
