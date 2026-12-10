@@ -43,10 +43,10 @@
     function move(now) {
       const t = duration ? Math.min(1, (now - time) / duration) : 1;
       const ease = t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2;
-      window.scrollTo(0, start + (end - start) * ease);
+      window.scrollTo({top:start + (end - start) * ease, behavior:'instant'});
       if (t < 1) scrollFrame = requestAnimationFrame(move);
       else {
-        window.scrollTo(0,destination());
+        window.scrollTo({top:destination(), behavior:'instant'});
         if (location.hash !== link.hash) history.pushState(null,'',link.hash);
         if (!target.hasAttribute('tabindex')) target.tabIndex = -1;
         target.focus({preventScroll:true});
@@ -68,6 +68,9 @@
     ['Ритм деталей','Архитектурные детали жилого пространства']
   ];
   const pictures = [figure.querySelector('picture')];
+  const caption = figure.querySelector('.plate-caption');
+  const title = caption.querySelector('.plate-title');
+  let visible = 0;
   let selected = 0;
   let version = 0;
   async function changeSlide(delta) {
@@ -84,13 +87,26 @@
       pic.append(source,img); figure.prepend(pic); pictures[index] = pic;
     }
     const image = pictures[index].querySelector('img');
-    try { await image.decode(); } catch { return; }
+    caption.setAttribute('aria-busy', 'true');
+    try { await image.decode(); }
+    catch {
+      if (request === version) {
+        if (index !== visible) {
+          pictures[index].remove();
+          delete pictures[index];
+        }
+        selected = visible;
+      }
+      return;
+    } finally {
+      if (request === version) caption.removeAttribute('aria-busy');
+    }
     if (request !== version) return;
     pictures.forEach((p,i) => { p.classList.toggle('selected',i===index); p.setAttribute('aria-hidden',String(i!==index)); });
-    const caption = figure.querySelector('.plate-title');
-    if (!reduced.matches) caption.animate([{opacity:.35},{opacity:1}], {duration:400});
-    caption.querySelector('b').textContent = '0' + (index+1) + ' / 03';
-    caption.querySelector('.plate-name').textContent = scenes[index][0];
+    visible = index;
+    if (!reduced.matches) title.animate([{opacity:.55},{opacity:1}], {duration:260});
+    title.querySelector('b').textContent = '0' + (index+1) + ' / 03';
+    title.querySelector('.plate-name').textContent = scenes[index][0];
   }
   figure.querySelectorAll('button').forEach(b => b.addEventListener('click', () => changeSlide(Number(b.dataset.slide))));
 })();

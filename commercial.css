@@ -1,11 +1,10 @@
-@view-transition { navigation:auto; }
 @media (prefers-reduced-motion:no-preference) {
+  @view-transition { navigation:auto; }
+  ::view-transition-group(root) { animation-duration:300ms; }
   ::view-transition-old(root) { animation-duration:160ms; }
   ::view-transition-new(root) { animation-duration:300ms; }
 }
-@media (prefers-reduced-motion:reduce) {
-  ::view-transition-old(root), ::view-transition-new(root) { animation:none; }
-}
+html { scroll-behavior:smooth; }
 .f-page {
   --f-serif:Georgia, 'Times New Roman', serif;
   --f-body:#57564d;
@@ -126,4 +125,107 @@
 @media (max-width:430px) {
   .f-dialog-foot { flex-wrap:wrap; }
   .f-gallery-controls { margin-left:auto; }
+}
+
+/* FORMA controls borrow the fine rules and inset captions of the project plates. */
+:root { --f-control:260ms cubic-bezier(.25,.55,.3,1); }
+.opening h1 { font-size:clamp(56px,6.45vw,114px); letter-spacing:-.061em; }
+.hero-sub { max-width:35ch; }
+.hero-plate { --plate-caption-size:88px; --plate-scroll:0%; --plate-zoom:1; }
+.hero-plate::after { content:none; }
+.plate-slide { bottom:var(--plate-caption-size); height:auto; overflow:hidden; }
+.hero-plate .plate-slide img {
+  --plate-enter:1;
+  translate:0 var(--plate-scroll,0%);
+  scale:calc(var(--plate-zoom,1) * var(--plate-enter));
+  transition:transform 700ms var(--ease), filter 500ms var(--ease);
+}
+.forma-line-mask { overflow:clip; overflow-clip-margin:.18em; }
+.plate-caption {
+  inset:auto 0 0;
+  min-height:var(--plate-caption-size);
+  padding:12px clamp(16px,3vw,54px);
+  align-items:center;
+  background:#e9e3d8;
+  color:#26271f;
+  border-top:1px solid #bcb6a6;
+}
+.plate-caption[aria-busy=true] .plate-kicker { color:#71664c; }
+.plate-kicker b { border-color:#a29a85; }
+.plate-controls button {
+  width:44px; height:44px;
+  border-color:#8f8a78; border-radius:0; color:#31352a; background:transparent;
+}
+.plate-controls button:is(:hover,:focus-visible) { background:#353b2f; color:var(--paper); border-color:#353b2f; }
+.corner-mark { display:none; }
+.fm-work-info { border-top:1px solid var(--fm-line); margin-top:10px; }
+.fm-work-info .fm-arrow { border:0; color:var(--olive); border-radius:0; }
+.fm-work a:hover .fm-arrow { background:transparent; color:var(--ink); }
+.fm :is(.fm-filters,.fm-dialog,.fm-samples) button, .fm-samples button span, .fm-plus { border-radius:0; }
+.fm-filters button { min-height:44px; }
+.fm button:active, .fm summary:active .fm-plus { transform:none; }
+.fm-work img { transition:scale 700ms var(--ease); }
+.fm-work a:hover img { transform:none; scale:1.027; }
+.fm-material-images img { transition:opacity 580ms var(--fm-ease); }
+.fm-work a:is(:hover,:focus-visible) .fm-arrow { transform:translate(2px,-2px); }
+.fm-dialog::backdrop { background:transparent; backdrop-filter:none; }
+html.gsap-ready .fm-stage img.fm-chosen { transition:none; }
+.f-dialog {
+  opacity:0;
+  transform:translateY(12px);
+  transition:opacity 320ms var(--ease), transform 320ms var(--ease), display 320ms allow-discrete, overlay 320ms allow-discrete;
+}
+.f-dialog[open] { opacity:1; transform:none; }
+.f-dialog::backdrop { background:transparent; transition:background-color 320ms var(--ease), display 320ms allow-discrete, overlay 320ms allow-discrete; }
+.f-dialog[open]::backdrop { background:#211e18ba; }
+@starting-style {
+  .f-dialog[open] { opacity:0; transform:translateY(12px); }
+  .f-dialog[open]::backdrop { background:transparent; }
+}
+.f-filters, .fm-filters { gap:8px; }
+:is(.f-filters,.fm-filters) button { border-color:transparent; border-bottom-color:#918872; background:none; }
+:is(.f-filters,.fm-filters) button[aria-pressed=true] { border-color:#353b2f; background:#353b2f; color:#fff; }
+:is(.ink-action,.head-action,.down-link,.line-action) { min-height:44px; }
+.ink-action { border:1px solid #353b2f; }
+.line-action { text-decoration:underline; text-decoration-color:#b4ad99; text-underline-offset:.36em; }
+.line-action::after { content:none; }
+.line-action:is(:hover,:focus-visible) { color:#4f583f; text-decoration-color:currentColor; }
+.down-link span { border:0; border-radius:0; }
+:is(.ink-action,.head-action,.line-action,.down-link,.plate-controls button,.fm button,.f-icon,.f-filters button,.fe-actions button,.fe-up,.menu-key) {
+  transition:color var(--f-control), background-color var(--f-control), border-color var(--f-control), transform var(--f-control);
+}
+:is(.head-action,.ink-action,.line-action,.plate-controls button) span {
+  display:inline-block; transition:transform var(--f-control);
+}
+:is(.head-action,.ink-action,.line-action):is(:hover,:focus-visible) span { transform:translate(2px,-1px); }
+.plate-controls [data-slide="-1"]:is(:hover,:focus-visible) span { transform:translateX(-2px); }
+.plate-controls [data-slide="1"]:is(:hover,:focus-visible) span { transform:translateX(2px); }
+:is(.ink-action,.head-action,.line-action,.plate-controls button,.fm button,.f-icon,.f-filters button,.fe-actions button,.fe-up,.menu-key):active:not(:disabled) {
+  transform:scale(.988); transition-duration:95ms;
+}
+#fe-back { padding-inline:10px; border-bottom:1px solid #a79e8b; }
+#fe-back:is(:hover,:focus-visible) { background:#eae5da; color:#353b2f; }
+button:disabled, #fe-next:disabled { opacity:.6; cursor:default; transform:none; }
+.fe-done { border-top:1px solid #7d816a; padding-top:16px; }
+.fe-done h3 { color:#353b2f; }
+@media (max-width:800px) {
+  .opening h1 { font-size:clamp(46px,6.7vw,72px); }
+  .menu-key { flex:0 0 44px; }
+}
+@media (max-width:650px) {
+  .opening h1 { font-size:clamp(47px,11vw,68px); }
+  .hero-plate { --plate-caption-size:68px; height:clamp(330px,90vw,465px); }
+}
+@media (max-width:380px) {
+  .mast-inner { gap:5px; }
+  .mast .brand { font-size:25px; gap:7px; }
+  .mast .head-action { padding-inline:8px; }
+  .fm-steps { grid-template-columns:1fr; gap:18px; }
+  .fm-steps h3 { margin-top:10px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero-plate:hover .plate-slide img { transform:none; }
+  .fm-work a:hover img { scale:none; }
+  :is(.ink-action,.head-action,.line-action,.plate-controls button,.fm button,.f-icon,.f-filters button,.fe-actions button,.fe-up,.menu-key),
+  :is(.head-action,.ink-action,.line-action,.plate-controls button) span, .fm-work .fm-arrow { transform:none !important; }
 }
