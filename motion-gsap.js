@@ -35,11 +35,11 @@
     gsap.timeline({ defaults: { ease: 'power3.out' } })
       .from('.studio-label span', { scaleX: 0, transformOrigin: 'left', duration: 0.5 }, 0)
       .from('.hero-sub, .hero-actions', {
-        autoAlpha: 0, y: 12, duration: 0.56, stagger: 0.09, clearProps: 'all'
+        opacity: 0, y: 12, duration: 0.56, stagger: 0.09, clearProps: 'all'
       }, 0.1)
       .from('.plate-title', { autoAlpha: 0, y: 12, duration: 0.55, clearProps: 'all' }, 0.2)
       .from(plate, {
-        autoAlpha: 0,
+        opacity: 0,
         clipPath: 'inset(0 0 7% 0)',
         duration: 1.05,
         ease: 'power2.out',
@@ -89,7 +89,7 @@
     gsap.utils.toArray('.fm-work, .fm-service, .fm-questions details, .fe-calc').forEach((item) => {
       gsap.from(item, {
         y: 18,
-        autoAlpha: 0,
+        opacity: 0,
         duration: 0.58,
         ease: 'power3.out',
         immediateRender: false,
@@ -107,9 +107,9 @@
     observer.observe(resizeTarget);
 
     const onFilter = () => gsap.fromTo('.fm-work:not([hidden])', {
-      autoAlpha: 0, y: 14
+      opacity: 0, y: 14
     }, {
-      autoAlpha: 1, y: 0, duration: 0.48, stagger: 0.055,
+      opacity: 1, y: 0, duration: 0.48, stagger: 0.055,
       ease: 'power3.out', clearProps: 'all'
     });
     const onGallery = () => {

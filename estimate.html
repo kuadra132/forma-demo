@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2eb"><meta name="description" content="Демонстрационный расчёт стоимости интерьерного проекта FORMA.">
+<title>Стоимость проекта — FORMA</title><link rel="icon" href="forma.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="end.css"><link rel="stylesheet" href="commercial.css">
+<script defer src="commercial.js"></script><script defer src="end.js"></script>
+<noscript><style>.fe-controls{display:none}.fe-calc{grid-template-columns:1fr}</style></noscript>
+</head><body class="f-page" id="top">
+<a class="jump-content" href="#main">К содержанию</a>
+<header class="mast"><div class="mast-inner"><a class="brand" href="index.html" aria-label="FORMA, на главную"><span class="brand-symbol" aria-hidden="true"></span>FORMA</a>
+<nav class="mast-nav" aria-label="Основная навигация"><a href="projects.html">Проекты</a><a href="services.html">Услуги</a><a href="process.html">Этапы</a><a href="estimate.html" aria-current="page">Стоимость</a><a href="faq.html">FAQ</a></nav>
+<a class="head-action" href="brief.html">Собрать бриф <span aria-hidden="true">↗</span></a>
+<button type="button" class="menu-key" aria-label="Открыть меню" aria-controls="mobile-nav" aria-expanded="false"><i></i><i></i></button></div>
+<nav id="mobile-nav" class="mobile-nav" aria-label="Мобильная навигация" inert><div><a href="projects.html">Проекты</a><a href="services.html">Услуги</a><a href="process.html">Этапы</a><a href="estimate.html" aria-current="page">Стоимость</a><a href="faq.html">FAQ</a></div></nav></header>
+<main id="main" tabindex="-1"><nav class="f-wrap f-crumb" aria-label="Путь к странице"><a href="index.html">Главная</a> <span aria-hidden="true">/</span> <span aria-current="page">Стоимость проекта</span></nav>
+<section class="f-wrap f-intro"><p class="f-label">ДЕМО / СТОИМОСТЬ</p>
+<div><h1>Ориентир <em>по бюджету.</em></h1><p>Выберите состав интерьерного проекта и проверьте, как на оценку влияют площадь, тип объекта и сопровождение.</p>
+</div></section><section id="cost" class="fe-section fe-cost" aria-labelledby="fe-cost-title">
+  <div class="fe-wrap">
+    <div class="fe-heading"><p class="fe-kicker">Стоимость</p><h2 id="fe-cost-title">Рассчитать проект</h2><p>Выберите состав работ для вашего пространства.</p></div>
+    <noscript><p>Для интерактивного расчёта включите JavaScript. Демонстрационные ставки — 1 500, 3 000 и 5 000 ₽/м² по составу пакета.</p></noscript>
+    <div class="fe-calc">
+      <div class="fe-controls">
+        <label class="fe-label" for="fe-object">Тип объекта</label>
+        <select id="fe-object" class="fe-input"><option value="1">Квартира</option><option value="1.15">Загородный дом</option><option value="1.25">Коммерческое пространство</option></select>
+        <div class="fe-area"><label class="fe-label" for="fe-area">Площадь</label><div><input id="fe-area" type="number" min="20" max="500" step="1" value="80" inputmode="numeric" aria-describedby="fe-area-error"><span>м²</span></div></div>
+        <input type="range" id="fe-slider" min="20" max="500" value="80" aria-label="Площадь помещения, квадратные метры">
+        <div class="fe-range-ends"><span>20 м²</span><span>500 м²</span></div>
+        <p class="fe-error" id="fe-area-error" aria-live="polite"></p>
+        <fieldset class="fe-fieldset"><legend>Пакет услуг</legend><div class="fe-packages">
+          <label><input type="radio" name="fe-package" value="1500"><span>Планировка</span></label>
+          <label><input type="radio" name="fe-package" value="3000" checked><span>Концепция</span></label>
+          <label><input type="radio" name="fe-package" value="5000"><span>Полный проект</span></label>
+        </div></fieldset>
+        <label class="fe-support"><input id="fe-support" type="checkbox"><span>Добавить сопровождение</span><small>+800 ₽/м²</small></label>
+      </div>
+      <div class="fe-estimate">
+        <p class="fe-kicker">Предварительный расчёт</p><output id="fe-total" aria-live="polite">240 000 ₽</output>
+        <p id="fe-package-info">Планировка, концепция материалов и визуальное решение интерьера.</p>
+        <div class="fe-breakdown"><span>Площадь × ставка × коэффициент объекта</span><strong id="fe-formula">80 м² × 3 000 ₽/м² × 1</strong></div>
+        <p class="fe-fine">Демонстрационные расценки. Расчёт не является коммерческой офертой.</p>
+      </div>
+    </div>
+  </div>
+</section><section class="f-closing"><div class="f-wrap"><div><h2>Соберите исходные данные</h2><p>Бриф фиксирует параметры объекта и пожелания по будущему пространству.</p></div><div class="f-actions"><a class="ink-action" href="brief.html">К брифу <span aria-hidden="true">↗</span></a></div></div></section>
+</main><footer class="fe-footer"><div class="fe-wrap"><div class="fe-footer-top"><a class="fe-wordmark" href="index.html">FORMA</a><a class="fe-up" href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
+<nav aria-label="Разделы в подвале"><a href="projects.html">Проекты</a><a href="services.html">Услуги</a><a href="process.html">Этапы</a><a href="estimate.html" aria-current="page">Стоимость</a><a href="faq.html">FAQ</a><a href="brief.html">Бриф</a></nav>
+<p class="fe-demo">Демонстрационный сайт вымышленной студии. Проекты, услуги и расчёты созданы для портфолио.</p></div></footer>
+</body></html>

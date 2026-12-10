@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2eb"><meta name="description" content="Интерактивный демонстрационный бриф FORMA с выбором площади, стиля, услуг и бюджета.">
+<title>Бриф проекта — FORMA</title><link rel="icon" href="forma.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="end.css"><link rel="stylesheet" href="commercial.css">
+<script defer src="commercial.js"></script><script defer src="end.js"></script>
+
+</head><body class="f-page" id="top">
+<a class="jump-content" href="#main">К содержанию</a>
+<header class="mast"><div class="mast-inner"><a class="brand" href="index.html" aria-label="FORMA, на главную"><span class="brand-symbol" aria-hidden="true"></span>FORMA</a>
+<nav class="mast-nav" aria-label="Основная навигация"><a href="projects.html">Проекты</a><a href="services.html">Услуги</a><a href="process.html">Этапы</a><a href="estimate.html">Стоимость</a><a href="faq.html">FAQ</a></nav>
+<a class="head-action" href="brief.html" aria-current="page">Собрать бриф <span aria-hidden="true">↗</span></a>
+<button type="button" class="menu-key" aria-label="Открыть меню" aria-controls="mobile-nav" aria-expanded="false"><i></i><i></i></button></div>
+<nav id="mobile-nav" class="mobile-nav" aria-label="Мобильная навигация" inert><div><a href="projects.html">Проекты</a><a href="services.html">Услуги</a><a href="process.html">Этапы</a><a href="estimate.html">Стоимость</a><a href="faq.html">FAQ</a></div></nav></header>
+<main id="main" tabindex="-1"><nav class="f-wrap f-crumb" aria-label="Путь к странице"><a href="index.html">Главная</a> <span aria-hidden="true">/</span> <span aria-current="page">Бриф проекта</span></nav>
+<section class="f-wrap f-intro"><p class="f-label">ОБЪЕКТ / ПОЖЕЛАНИЯ</p>
+<div><h1>Бриф <em>проекта.</em></h1><p>Выберите тип объекта, площадь, стиль, состав работ и ориентир по бюджету. Результат появится на этой странице.</p>
+</div></section><section id="contact" class="fe-section fe-contact" aria-labelledby="fe-contact-title">
+  <div class="fe-wrap fe-split">
+    <div class="fe-heading"><p class="fe-kicker">Обсудить проект</p><h2 id="fe-contact-title">С чего начнётся<br><em>ваш интерьер?</em></h2><p>Соберите короткий бриф о пространстве и своих приоритетах. Для демонстрации достаточно трёх шагов.</p></div>
+    <div class="fe-brief">
+      <div class="fe-progress"><span id="fe-step-caption">Шаг 1 из 3</span><span id="fe-step-name">Объект</span></div><div class="fe-meter" aria-hidden="true"><i></i></div>
+      <form id="fe-wizard" novalidate>
+        <div class="fe-pages">
+          <fieldset data-page="0" class="fe-page"><legend>Какое у вас пространство?</legend><div class="fe-choices">
+            <label><input type="radio" name="fe-kind" value="Квартира" data-object="flat" required><span>Квартира</span></label>
+            <label><input type="radio" name="fe-kind" value="Загородный дом" data-object="house"><span>Загородный дом</span></label>
+            <label><input type="radio" name="fe-kind" value="Коммерческое пространство" data-object="public"><span>Коммерческое пространство</span></label>
+          </div></fieldset>
+          <fieldset data-page="1" class="fe-page" hidden disabled><legend>Площадь и состав работ</legend>
+            <label for="fe-brief-area" class="fe-label">Площадь, м²</label><input class="fe-input" type="number" id="fe-brief-area" min="1" max="100000" step="1" placeholder="Например, 80" inputmode="numeric" required>
+            <fieldset class="fe-fieldset"><legend>Какие услуги вам нужны?</legend><div class="fe-checks">
+              <label><input type="checkbox" name="fe-service" value="Дизайн интерьера" data-service-key="interior">Дизайн интерьера</label><label><input type="checkbox" name="fe-service" value="Архитектурное проектирование" data-service-key="architecture">Архитектурное проектирование</label><label><input type="checkbox" name="fe-service" value="Комплектация и сопровождение" data-service-key="support">Комплектация и сопровождение</label>
+            </div></fieldset>
+          </fieldset>
+          <fieldset data-page="2" class="fe-page" hidden disabled><legend>Что для вас важно?</legend>
+            <label for="fe-priority" class="fe-label">Главный приоритет</label><select class="fe-input" id="fe-priority" required><option value="">Выберите приоритет</option><option>Удобная планировка</option><option>Натуральные материалы</option><option>Цельный визуальный образ</option><option>Помощь на этапе реализации</option></select>
+            <label class="fe-label f-home-style" for="fe-style">Стиль интерьера</label><select class="fe-input" id="fe-style" required><option value="">Выберите стиль</option><option>Тёплый минимализм</option><option>Природный современный</option><option>Современная классика</option><option>Пока не определён</option></select>
+            <label for="fe-budget" class="fe-label">Бюджет на проектирование</label><select class="fe-input" id="fe-budget" required><option value="">Выберите диапазон</option><option>До 300 000 ₽</option><option>300 000–700 000 ₽</option><option>Более 700 000 ₽</option><option>Пока не определён</option></select>
+          </fieldset>
+          <div data-page="3" class="fe-page fe-done" hidden tabindex="-1"><h3>Ваш бриф готов</h3><p id="fe-recap"></p><p>Это демонстрация. Заявка не отправлена, контактные данные не собирались.</p></div>
+        </div>
+        <p class="fe-error" id="fe-form-error" role="alert"></p>
+        <div class="fe-actions"><button id="fe-back" type="button" hidden>← Назад</button><button id="fe-next" type="submit">Далее <span aria-hidden="true">→</span></button></div>
+      </form>
+      <noscript>Для пошагового брифа включите JavaScript.</noscript>
+    </div>
+  </div>
+</section>
+</main><footer class="fe-footer"><div class="fe-wrap"><div class="fe-footer-top"><a class="fe-wordmark" href="index.html">FORMA</a><a class="fe-up" href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
+<nav aria-label="Разделы в подвале"><a href="projects.html">Проекты</a><a href="services.html">Услуги</a><a href="process.html">Этапы</a><a href="estimate.html">Стоимость</a><a href="faq.html">FAQ</a><a href="brief.html">Бриф</a></nav>
+<p class="fe-demo">Демонстрационный сайт вымышленной студии. Проекты, услуги и расчёты созданы для портфолио.</p></div></footer>
+</body></html>
